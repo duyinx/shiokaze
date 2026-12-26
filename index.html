@@ -8,7 +8,7 @@
 <meta property="og:description" content="在雨后的海岸公路上滑长板。三条日系夏日赛道，压弯、翻板、飞越路障。支持手机、键盘和双人竞速，打开即玩。"><meta property="og:type" content="website">
 <meta property="og:url" content="https://duyinx.github.io/shiokaze/"><meta property="og:image" content="https://duyinx.github.io/shiokaze/share.jpg">
 <meta property="og:image:width" content="1280"><meta property="og:image:height" content="720"><meta name="twitter:card" content="summary_large_image">
-<link rel="preload" as="script" href="race-9243602671.js">
+<link rel="preload" as="script" href="race-bdd7797007.js">
 <link rel="preload" as="image" href="assets/logo.webp">
 <link rel="preload" as="image" href="assets/bay.webp">
 <link rel="preload" as="image" href="assets/grove.webp">
@@ -215,6 +215,29 @@ small{font-size:.79em;color:#4f6a8a}
  #inside:has(#qrCode) .callout{font-size:.83em;margin:.48em 0}
  #inside:has(#qrCode) .action{grid-column:1/-1}
 }
+#inside .error:empty{display:none}
+#inside .error{line-height:1.45;margin-top:.64em}
+#inside .onlineMode{padding-top:.24em;margin-top:.95em;border-top:1px solid #19315326}
+#inside .onlineMode .option{font-size:1em;padding:.52em .05em .38em;border:none}
+#inside .onlineMode small{display:block;line-height:1.5;font-size:.84em}
+#inside .netProgress{line-height:1.6}
+#inside .netProgress:before{content:'';display:inline-block;vertical-align:.08em;height:.58em;width:.58em;border-radius:50%;background:#04948b;margin-right:.6em;box-shadow:0 0 0 .18em #06998724}
+#inside .code input{touch-action:manipulation;cursor:text;font-size:max(16px,1.13em)}
+#roomLink,.roomnumber{user-select:text;-webkit-user-select:text;-webkit-touch-callout:default;cursor:text}
+#inside #roomLink{font-size:.85em;padding:.75em .86em}
+@media(max-height:465px) and (min-width:580px){
+ #sheet:has(#joinCode){width:min(595px,94vw)}
+ #sheet:has(#joinCode) .bar{margin-bottom:.63em}
+ #inside:has(#joinCode){display:grid;grid-template-columns:1.42fr 1fr;column-gap:1.35em}
+ #inside .onlineIntro{grid-row:1;grid-column:1/-1;margin:0 0 .32em;font-size:.91em}
+ #inside .onlineMode{grid-column:2;grid-row:2/4;border-top:none;border-left:1px solid #19315326;margin-top:.8em;padding:0 0 0 1em}
+ #inside .onlineMode .option{padding:0 0 .56em}
+ #inside .code{grid-column:1}
+ #inside #netError{grid-column:1/-1}
+}
+
+#inside .code button.primary{font-size:1em;color:var(--ink);height:auto;box-shadow:0 2px 0 var(--ink);border:2px solid var(--ink);margin-bottom:2px}
+#roomLink{word-break:break-all}
 </style></head><body><svg aria-hidden="true" class="symbols" xmlns="http://www.w3.org/2000/svg">
 <symbol id="vol" viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3z" fill="currentColor"/><path d="M16 8a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14"/></symbol>
 <symbol id="mute" viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3z" fill="currentColor"/><path d="m16 9 6 6m0-6-6 6"/></symbol>
@@ -289,4 +312,4 @@ small{font-size:.79em;color:#4f6a8a}
  <div id="toast" role="status" hidden></div>
  <div id="loading"><div><div class="bootmark"><svg class="ico"><use href="#board"/></svg></div><b id="loadText">正在准备赛道</b><div id="loadingbar"><i></i></div></div></div>
 </main>
-<script src="race-9243602671.js"></script></body></html>
+<script src="race-bdd7797007.js"></script></body></html>
